@@ -11,3 +11,4 @@ Summary of Stage I and II:
 Summary of Stage III:
 * Created an EER Diagram in LucidCharts that mapped the subpart of the database that the project will be based off
 * The finished diagram is available in the Documents folder in the MGK repository for review
+https://github.com/CSC315Sm2020/project-mgk/blob/master/Documents/Database%20EER%20Diagram.pdf
