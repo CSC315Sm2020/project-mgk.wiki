@@ -7,5 +7,7 @@ We created a relational schema, which was the basis for our BCNF diagram where w
 All documents and diagrams can be found in the documents subfolder, and below:
 
 Relational Schema: https://github.com/CSC315Sm2020/project-mgk/blob/master/Documents/Relational%20Schema.pdf
+
 BCNF: https://github.com/CSC315Sm2020/project-mgk/blob/master/Documents/BCNF.pdf
+
 Part IV Doc: https://github.com/CSC315Sm2020/project-mgk/blob/master/Documents/Part4.pdf
