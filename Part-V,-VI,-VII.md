@@ -16,3 +16,8 @@ Part VI:
 We presented our final product to the class on July 14, 2020. All three of us explained our ideas, brainstorms and plannings for the project. Then we demonstrated the user interface to the class so that they could see the success of the database.
 
 The slideshow can be referenced in the documents folder, or it can be visited by this link: https://github.com/CSC315Sm2020/project-mgk/blob/master/Documents/CSC%20315%20Presentation.pdf
+
+Part VII:
+We finished our report together, and we uploaded the document in google classroom. It includes a cover page and a brief executive summary that describes the overall project.
+
+The part VII document can be referenced in the documents folder, or it can be visited by this link: https://github.com/CSC315Sm2020/project-mgk/blob/master/Documents/Stage%20VII.pdf
